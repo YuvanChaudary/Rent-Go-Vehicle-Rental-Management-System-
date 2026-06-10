@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext.js';
 import Header from './components/Header.js';
 import Footer from './components/Footer.js';
@@ -15,7 +15,7 @@ import { AdminDashboard } from './pages/admin/Dashboard.js';
 export default function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <HashRouter>
         <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-amber-500 selection:text-slate-900">
           
           <Header />
@@ -84,7 +84,7 @@ export default function App() {
           <Footer />
 
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </AuthProvider>
   );
 }

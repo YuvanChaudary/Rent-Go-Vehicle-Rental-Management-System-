@@ -51,4 +51,4 @@ Rent Go is a comprehensive, modern Vehicle Rental Management System built with a
 - `npm run lint`: Runs TypeScript type checking.
 
 ## License
-MIT License
+Apache-2.0 license

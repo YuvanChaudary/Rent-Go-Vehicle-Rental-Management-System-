@@ -1,0 +1,14 @@
+1. Install dependencies:
+npm install
+
+2. Create a .env file from .env.example and configure your environment variables (like MongoDB URI, Gemini API Key, etc.):
+copy .env.example .env
+
+3. Run the development server (runs both Vite frontend and Express backend via server.ts):
+npm run dev
+
+4. Build the project for production:
+npm run build
+
+5. Start the production build:
+npm start

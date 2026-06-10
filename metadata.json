@@ -1,0 +1,8 @@
+{
+  "name": "RentiGo Architecture Blueprint",
+  "description": "Production-ready system architecture blueprint and infrastructure design for the RentiGo Vehicle Rental Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
